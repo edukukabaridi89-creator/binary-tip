@@ -5,7 +5,7 @@
 // for the social links, set the variable to `none` to hide that icon. See DEPLOY.md for the full list.
 const env = (v: unknown, fallback: string) => (typeof v === 'string' && v.trim() ? v.trim() : fallback);
 const link = (v: unknown, fallback: string) => (typeof v === 'string' && v.trim().toLowerCase() === 'none' ? '' : env(v, fallback));
-export const APP_NAME = env(process.env.NEXT_PUBLIC_DERIV_APP_NAME, 'Binary Cash'); // splash screen name + browser tab title
+export const APP_NAME = env(process.env.NEXT_PUBLIC_DERIV_APP_NAME, 'Binary Tip'); // splash screen name + browser tab title
 export const TAGLINE = env(process.env.NEXT_PUBLIC_TAGLINE, 'Cash In On Every Tick.'); // line under the name on the splash screen
 
 /** Green typed greeting shown right after the splash. Set NEXT_PUBLIC_WELCOME_MESSAGE to change it, or to `none` to turn it off. */

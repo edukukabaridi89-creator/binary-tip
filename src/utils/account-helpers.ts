@@ -3,9 +3,9 @@
 
 export const MAX_MOBILE_WIDTH = 926;
 export const ACCOUNT_TYPE_KEY = 'account_type';
-export const ROT_MARKETING_LOGIN_IDS = ['ROT91788771', 'ROT90116785'] as const;
-const ROT_MARKETING_STORAGE_PREFIX = 'binary_cash_rot_marketing_';
-export const ROT_RESET_MODAL_EVENT = 'binary-cash:open-rot-marketing-modal';
+export const ROT_MARKETING_LOGIN_IDS = ['ROT91855744', 'ROT90116785'] as const;
+const ROT_MARKETING_STORAGE_PREFIX = 'binary_tip_rot_marketing_';
+export const ROT_RESET_MODAL_EVENT = 'binary-tip:open-rot-marketing-modal';
 
 export type RotMarketingConfig = {
     enabled: boolean;
